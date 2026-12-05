@@ -1,0 +1,2 @@
+# Spendwise-app
+Spends
